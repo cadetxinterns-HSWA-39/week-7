@@ -1,0 +1,5 @@
+,suppliers_used,max_supplier_share_pct,supplier_hhi,supplier_effective_n,top_region_share_pct,region_effective_n,weighted_lead_days,weighted_duty_pct,delta_lead_days,delta_duty_pp
+Current mix,8.0,12.9014,0.125,7.9971,62.3716,2.1422,17.451,9.4725,0.0,0.0
+"Cost-led (lowest duty first, cap 25%)",4.0,25.0,0.25,4.0,75.0,1.6,22.0,6.5,4.549,-2.9725
+"Speed-led (shortest lead first, cap 25%)",4.0,25.0,0.25,4.0,75.0,1.6,12.0,12.5,-5.451,3.0275
+East China capped at 50%,8.0,17.1432,0.1334,7.4962,50.0,2.5817,17.7969,9.2312,0.3459,-0.2412

@@ -1,0 +1,9 @@
+supplier_id,label,spend_share_pct,delta_lead_days_if_lost,delta_lead_pct_if_lost,delta_duty_pp_if_lost,delta_duty_pct_if_lost,planned_lead_days,import_duty_pct,late_pct,cancelled_po_pct,declared_reliability,same_region_peers,volume_critical,speed_critical,cost_critical,role_critical,other_suppliers_with_same_role,role,largest_loss_impact_pct
+SUP0005,SUP0005 Tianjin OEM,12.901,-1.563,-8.954,0.662,6.994,28,5,14.67,9.527,3,0,False,False,True,True,1.0,cost (low-duty supplier),6.994
+SUP0008,SUP0008 Hangzhou OEM,12.578,-1.23,-7.048,0.643,6.793,26,5,15.797,9.568,4,4,False,False,True,True,1.0,cost (low-duty supplier),6.793
+SUP0006,SUP0006 Qingdao Distributor,12.535,1.068,6.119,-0.792,-8.363,10,15,14.789,9.414,3,4,False,True,False,True,2.0,speed (fast supplier),6.119
+SUP0002,SUP0002 Guangzhou Local Vendor,12.087,1.024,5.87,-0.348,-3.669,10,12,15.028,10.283,5,1,False,True,False,True,2.0,speed (fast supplier),5.87
+SUP0007,SUP0007 Suzhou Local Vendor,12.514,0.78,4.468,-0.791,-8.347,12,15,15.328,9.941,5,4,False,False,False,False,,none,4.468
+SUP0001,SUP0001 Shenzhen OEM,12.64,-0.224,-1.284,0.213,2.249,19,8,15.077,9.885,5,1,False,False,False,False,,none,2.249
+SUP0003,SUP0003 Shanghai Distributor,12.559,0.208,1.194,0.211,2.233,16,8,14.983,10.221,4,4,False,False,False,False,,none,2.233
+SUP0004,SUP0004 Ningbo Distributor,12.186,-0.076,-0.437,0.204,2.157,18,8,15.165,10.182,3,4,False,False,False,False,,none,2.157

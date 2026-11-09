@@ -1,0 +1,11 @@
+kind,measure,lowest_supplier,lowest,highest_supplier,highest,p_value,gap_pct,statistically_significant,practically_meaningful,flag
+observed,On-time delivery rate (%),SUP0008,84.20279,SUP0005,85.33043,0.97023,1.33919,False,False,False
+observed,Late by more than 3 days (% of POs),SUP0005,8.13362,SUP0003,9.21777,0.9119,13.32925,False,False,False
+observed,Mean lead-time variance (days),SUP0005,0.48548,SUP0008,0.54555,0.87673,12.3753,False,False,False
+observed,"Spread of lead-time variance (SD, days)",SUP0005,1.64966,SUP0003,1.78347,0.85347,8.11176,False,False,False
+observed,PO cancellation rate (%),SUP0006,9.41409,SUP0002,10.2826,0.9077,9.22567,False,False,False
+observed,Unit cost vs catalogue cost (ratio),SUP0008,1.05952,SUP0002,1.06293,0.47077,0.32131,False,False,False
+observed,Receipts missing from ledger (% of positions),SUP0005,8.70194,SUP0008,9.22452,0.82496,6.0054,False,False,False
+contract attribute,Planned lead time (days),SUP0002,10.0,SUP0005,28.0,,180.0,,True,True
+contract attribute,Import duty rate (%),SUP0005,5.0,SUP0006,15.0,,200.0,,True,True
+contract attribute,Declared reliability score (1-5),SUP0004,3.0,SUP0001,5.0,,66.66667,,True,True
