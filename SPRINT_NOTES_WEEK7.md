@@ -6,7 +6,7 @@
 - Kukoyi Zainab Omotola — Data Analyst
 - Nyong Asuabiat — Data Analyst
 
-**Scrum Master this week:** _(to be filled in by the team)_
+**Scrum Master this week:** Odetunde Olumide Temitope
 
 **Sprint scope:** Supplier Contribution Analysis, Supplier Reliability, Supplier Performance Comparison, Supplier Dependency Risk, Critical Supplier Identification, Supplier Diversification
 
